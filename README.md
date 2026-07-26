@@ -9,8 +9,8 @@ Predicting household energy consumption from features like square footage, occup
 
 | Notebook | Description |
 |---|---|
-| [`01_linear_regression_from_scratch.ipynb`](notebooks/linear_regression_from_scratch.ipynb) | Gradient descent linear regression built from scratch (NumPy only). Tunes learning rate and epochs per feature, compares simple vs. multiple regression across feature combinations. |
-| [`02_polynomial_regression.ipynb`](notebooks/polynomial_regression.ipynb) | Polynomial regression (degree 1–10) using scikit-learn, with train/test split, to study overfitting as model complexity increases. |
+| [`01_linear_regression_from_scratch.ipynb`]([notebooks/linear_regression_from_scratch.ipynb](https://github.com/mennayassser/energy-consumption-regression/blob/d878abe7f40a4d855e4a826f747452792708629a/linear%20regression/linear%20regression%20from%20scratch.ipynb)) | Gradient descent linear regression built from scratch (NumPy only). Tunes learning rate and epochs per feature, compares simple vs. multiple regression across feature combinations. |
+| [`02_polynomial_regression.ipynb`]([notebooks/polynomial_regression.ipynb](https://github.com/mennayassser/energy-consumption-regression/blob/d878abe7f40a4d855e4a826f747452792708629a/polynomial%20regression/polynomial%20regression.ipynb)) | Polynomial regression (degree 1–10) using scikit-learn, with train/test split, to study overfitting as model complexity increases. |
 
 ## Dataset
 
